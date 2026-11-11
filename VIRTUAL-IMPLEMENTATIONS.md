@@ -9,5 +9,6 @@
 
 <p>Overall, a cash counting machine is a useful invention that makes money management simple, efficient and convenient.</p>
 
-/p>/body>
+    
+</body>
 </html>
