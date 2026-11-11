@@ -13,4 +13,7 @@
 </body>
 </html>
 
+<h2> 6.2 2D Sketches
+index.html
+<img width="1199" height="1600" alt="WhatsApp Image 2026-11-11 at 9 46 55 PM (1)" src="https://github.com/user-attachments/assets/863541c1-4c80-471a-b7f8-13e6e8a37d13" />
 
