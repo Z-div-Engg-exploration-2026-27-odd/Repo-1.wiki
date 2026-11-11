@@ -1,5 +1,4 @@
-
-
+<h2> 6.1 Introduction</h2> 
 <h1>INTRODUCTION TO CASH COUNTING MACHINE</h1>
 
 <p>A cash counting machine is an electronic device used to count currency notes quickly and accurately. It is commonly used in banks, shops, supermarkets, offices and other business organisations where large amounts of cash are handled every day.</p>
